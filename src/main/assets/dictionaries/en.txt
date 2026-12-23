@@ -1,0 +1,6 @@
+Open English Wordnet 2025, Open English Wordnet Community. Derived from Princeton WordNet. Licensed under CC BY 4.0.
+https://creativecommons.org/licenses/by/4.0/
+https://en-word.net/
+https://github.com/globalwordnet/english-wordnet
+
+QuickBar extracts headwords and definitions, groups senses, normalizes search keys and compresses the index for offline use.

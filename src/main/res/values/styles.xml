@@ -1,0 +1,11 @@
+<resources>
+    <!-- ActivityTaskManager decides whether to keep the previous surface visible
+         before onCreate runs, including launches through the launcher alias. -->
+    <style name="QuickBarWindow" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowDisablePreview">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+</resources>
